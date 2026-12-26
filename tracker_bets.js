@@ -6,5 +6,12 @@ window.BETS=[
 ["B536","2026-12-27 10:10","Dabble","NOP @ BKN","Jeremiah Fears","6+ Rebounds","3.60","50","ladder","rebounds","Over"],
 ["B537","2026-12-27 12:10","Neds","PHX @ DAL","Cooper Flagg","Over 6.5 Rebounds","1.88","50","ladder","rebounds","Over"],
 ["B538","2026-12-27 12:10","Dabble","PHX @ DAL","Devin Booker","3+ Threes","2.30","50","ladder","threes","Over"],
-["B539","2026-12-27 12:10","Dabble","PHX @ DAL","Devin Booker","4+ Rebounds","2.20","50","ladder","rebounds","Over"]
+["B539","2026-12-27 12:10","Dabble","PHX @ DAL","Devin Booker","4+ Rebounds","2.20","50","ladder","rebounds","Over"],
+["B540","2026-12-27 14:40","Dabble","MEM @ LAC","Kris Murray","4+ Rebounds","1.92","50","ladder","rebounds","Over"],
+["B541","2026-12-27 14:40","Neds","MEM @ LAC","Zach Edey","Over 6.5 Rebounds","1.80","50","ladder","rebounds","Over"],
+["B542","2026-12-27 11:10","Dabble","TOR @ ORL","R.J. Barrett","Under 5.5 Rebounds","2.15","50","ladder","rebounds","Under"],
+["B543","2026-12-27 14:40","Neds","MEM @ LAC","Brandon Ingram","Under 4.5 Assists","1.65","50","ladder","assists","Under"],
+["B544","2026-12-27 14:40","Neds","MEM @ LAC","Cedric Coward","Over 6.5 Rebounds","1.78","50","ladder","rebounds","Over"],
+["B545","2026-12-27 14:40","Neds","MEM @ LAC","Jaylen Wells","Under 9.5 Points","1.85","50","ladder","points","Under"],
+["B546","2026-12-27 12:10","Dabble","DET @ CHI","Isaac Okoro","10+ Points","3.00","50","stats-trial","points","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
