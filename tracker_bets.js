@@ -33,5 +33,11 @@ window.BETS=[
 ["B585","2026-12-28 11:10","Dabble","POR @ DET","Deni Avdija","Over 1.5 Threes","2.05","50","ladder","threes","Over"],
 ["B586","2026-12-28 11:10","Sportsbet","ATL @ SAS","Devin Vassell","5+ Assists","5.00","50","ladder","assists","Over"],
 ["B587","2026-12-28 13:10","Dabble","PHI @ LAC","Brook Lopez","Over 10.5 Points","1.88","50","ladder","points","Over"],
-["B588","2026-12-28 13:10","Neds","PHI @ LAC","Brook Lopez","22+ Points","14.00","80","fun","points","Over"]
+["B588","2026-12-28 13:10","Neds","PHI @ LAC","Brook Lopez","22+ Points","14.00","80","fun","points","Over"],
+["B589","2026-12-28 13:10","Dabble","PHI @ LAC","Aaron Gordon","Over 2.5 Assists","1.72","50","ladder","assists","Over"],
+["B590","2026-12-28 13:10","Dabble","MEM @ LAL","Isaiah Stewart","Over 8.5 Points","1.90","50","ladder","points","Over"],
+["B591","2026-12-28 13:10","Dabble","MEM @ LAL","Cam Spencer","Over 6.5 Assists","1.75","50","ladder","assists","Over"],
+["B592","2026-12-28 13:10","Dabble","MEM @ LAL","Jake LaRavia","Under 16.5 PRA","1.88","50","ladder","pra","Under"],
+["B593","2026-12-28 13:10","Sportsbet","MEM @ LAL","Quentin Grimes","6+ Assists","5.00","50","ladder","assists","Over"],
+["B594","2026-12-28 13:10","Neds","MEM @ LAL","Jaylen Wells","14+ Points","6.00","50","ladder","points","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
