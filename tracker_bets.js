@@ -7,7 +7,6 @@ window.BETS=[
 ["B621","2026-12-30 14:40","Dabble","HOU @ LAL","Jabari Smith Jr.","Over 5.5 Rebounds","2.30","50","ladder","rebounds","Over"],
 ["B622","2026-12-30 11:10","Neds","ORL @ CHA","Tristan da Silva","Over 3.5 Rebounds","1.75","50","ladder","rebounds","Over"],
 ["B623","2026-12-30 14:40","Neds","HOU @ LAL","Austin Reaves","40+ Points","14.00","50","fun","points","Over"],
-["B624","2026-12-30 12:10","Dabble","MIL @ OKC","Ryan Rollins","Under 5.5 Assists","1.72","50","ladder","assists","Under"],
 ["B625","2026-12-30 12:10","Dabble","MIA @ DAL","Bobby Portis","Under 4.5 Rebounds","2.05","50","ladder","rebounds","Under"],
 ["B626","2026-12-30 12:10","Dabble","SAS @ MEM","Julian Champagnie","Over 4.5 Rebounds","1.72","50","ladder","rebounds","Over"],
 ["B627","2026-12-30 12:10","Dabble","MIA @ DAL","Bam Adebayo","Under 8.5 Rebounds","2.08","50","ladder","rebounds","Under"],
@@ -16,5 +15,13 @@ window.BETS=[
 ["B630","2026-12-30 14:40","Dabble","HOU @ LAL","Walker Kessler","Under 24.5 PRA","2.05","50","ladder","pra","Under"],
 ["B631","2026-12-30 12:10","Dabble","SAS @ MEM","Zach Edey","Over 8.5 Points","2.05","50","ladder","points","Over"],
 ["B632","2026-12-30 14:10","Dabble","PHI @ SAC","Darius Acuff Jr.","Over 2.5 Threes","2.05","50","ladder","threes","Over"],
-["B633","2026-12-30 12:10","Neds","MIL @ OKC","AJ Green","18+ Points","14.00","50","fun","points","Over"]
+["B633","2026-12-30 12:10","Neds","MIL @ OKC","AJ Green","18+ Points","14.00","50","fun","points","Over"],
+["B634","2026-12-30 12:10","Dabble","MIL @ OKC","Brayden Burries","Over 19.5 Pts+Reb","2.05","50","ladder","pr","Over"],
+["B635","2026-12-30 14:10","Dabble","PHI @ SAC","LeBron James","Over 30.5 PRA","2.05","50","ladder","pra","Over"],
+["B636","2026-12-30 12:10","Dabble","SAS @ MEM","Jerami Grant","Under 9.5 Points","2.05","50","ladder","points","Under"],
+["B637","2026-12-30 12:10","Dabble","SAS @ MEM","Devin Vassell","Under 4.5 Rebounds","1.72","50","ladder","rebounds","Under"],
+["B638","2026-12-30 14:10","Dabble","PHI @ SAC","Maxime Raynaud","Under 4.5 Rebounds","2.08","50","ladder","rebounds","Under"],
+["B639","2026-12-30 11:10","Sportsbet","CHI @ ATL","Nickeil Alexander-Walker","5+ Assists","4.10","50","ladder","assists","Over"],
+["B640","2026-12-30 12:10","Dabble","MIL @ OKC","Tyler Herro","Under 4.5 Assists","2.08","50","ladder","assists","Under"],
+["B641","2026-12-30 12:10","Dabble","SAS @ MEM","Zach Edey","Under 7.5 Rebounds","1.88","50","ladder","rebounds","Under"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
