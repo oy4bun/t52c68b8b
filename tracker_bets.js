@@ -3,5 +3,6 @@ const K=["id","game_aedt","book","game","bet","line","odds","stake","ledger","pr
 window.BETS=[
 ["B618","2026-12-30 11:10","Neds","CHI @ ATL","Matas Buzelis","Over 4.5 Rebounds","1.87","50","ladder","rebounds","Over"],
 ["B619","2026-12-30 12:10","Neds","SAS @ MEM","Julian Champagnie","20+ Points","12.00","50","fun","points","Over"],
-["B620","2026-12-30 12:10","PointsBet","SAS @ MEM","Dylan Harper","31+ Points","10.00","50","fun","points","Over"]
+["B620","2026-12-30 12:10","PointsBet","SAS @ MEM","Dylan Harper","31+ Points","10.00","50","fun","points","Over"],
+["B621","2026-12-30 14:40","Dabble","HOU @ LAL","Jabari Smith Jr.","Over 5.5 Rebounds","2.30","50","ladder","rebounds","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
