@@ -7,5 +7,6 @@ window.BETS=[
 ["B651","2026-12-31 13:10","Dabble","PHI @ PHX","Tyrese Maxey","4+ Rebounds","2.02","50","ladder","rebounds","Over"],
 ["B652","2026-12-31 11:40","Neds","WAS @ TOR","Alex Sarr","Over 6.5 Rebounds","1.85","50","ladder","rebounds","Over"],
 ["B653","2026-12-31 11:10","Dabble","NOP @ DET","Jeremiah Fears","4+ Rebounds","1.92","50","ladder","rebounds","Over"],
-["B654","2026-12-31 11:10","Dabble","NOP @ DET","Daniss Jenkins","4+ Rebounds","2.20","50","ladder","rebounds","Over"]
+["B654","2026-12-31 11:10","Dabble","NOP @ DET","Daniss Jenkins","4+ Rebounds","2.20","50","ladder","rebounds","Over"],
+["B655","2026-12-31 11:40","Neds","WAS @ TOR","Bilal Coulibaly","16+ Points","13.00","50","fun","points","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
