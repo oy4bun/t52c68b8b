@@ -17,5 +17,10 @@ window.BETS=[
 ["B661","2026-12-31 11:40","Dabble","WAS @ TOR","Ja'Kobe Walter","Under 2.5 Threes","1.60","50","ladder","threes","Under"],
 ["B662","2026-12-31 14:10","Dabble","HOU @ GSW","Yaxel Lendeborg","8+ Rebounds","2.70","50","ladder","rebounds","Over"],
 ["B663","2026-12-31 14:10","Neds","HOU @ GSW","Reed Sheppard","18+ Points","12.00","50","fun","points","Over"],
-["B664","2026-12-31 11:40","Dabble","WAS @ TOR","Kyshawn George","Over 17.5 Points","2.05","50","ladder","points","Over"]
+["B664","2026-12-31 11:40","Dabble","WAS @ TOR","Kyshawn George","Over 17.5 Points","2.05","50","ladder","points","Over"],
+["B665","2026-12-31 13:10","Dabble","NYK @ UTA","Keyonte George","Under 3.5 Rebounds","2.15","50","ladder","rebounds","Under"],
+["B666","2026-12-31 11:10","Dabble","NOP @ DET","Daniss Jenkins","Under 15.5 Points","1.88","50","ladder","points","Under"],
+["B667","2026-12-31 11:10","Dabble","NOP @ DET","Isaiah Joe","Under 3.5 Assists","1.75","50","ladder","assists","Under"],
+["B668","2026-12-31 14:10","Dabble","HOU @ GSW","Alperen Sengun","Over 6.5 Assists","1.70","50","ladder","assists","Over"],
+["B669","2026-12-31 13:10","Dabble","NYK @ UTA","Keyonte George","Under 9.5 Assists","1.68","50","ladder","assists","Under"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
