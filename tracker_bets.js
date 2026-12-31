@@ -25,5 +25,9 @@ window.BETS=[
 ["B704","2027-01-01 07:10","Dabble","LAC @ CLE","Jarrett Allen","Under 8.5 Rebounds","2.05","50","ladder","rebounds","Under"],
 ["B705","2027-01-01 07:10","Dabble","ORL @ IND","Tristan da Silva","Under 4.5 Rebounds","1.75","50","ladder","rebounds","Under"],
 ["B706","2027-01-01 12:10","Dabble","LAL @ NOP","Austin Reaves","6+ Assists","2.15","50","ladder","assists","Over"],
-["B707","2027-01-01 07:10","Dabble","ORL @ IND","Wendell Carter Jr.","Under 8.5 Rebounds","1.70","50","ladder","rebounds","Under"]
+["B707","2027-01-01 07:10","Dabble","ORL @ IND","Wendell Carter Jr.","Under 8.5 Rebounds","1.70","50","ladder","rebounds","Under"],
+["B708","2027-01-01 12:10","Dabble","LAL @ NOP","Jeremiah Fears","Under 4.5 Rebounds","2.05","50","ladder","rebounds","Under"],
+["B709","2027-01-01 12:10","Dabble","LAL @ NOP","Austin Reaves","Under 4.5 Rebounds","2.05","50","ladder","rebounds","Under"],
+["B710","2027-01-01 07:10","Dabble","MIL @ ATL","Brayden Burries","Over 3.5 Assists","1.88","50","ladder","assists","Over"],
+["B711","2027-01-01 10:10","Dabble","BKN @ SAC","Day'Ron Sharpe","Over 8.5 Rebounds","2.05","50","ladder","rebounds","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
