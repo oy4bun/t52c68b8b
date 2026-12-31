@@ -119,6 +119,7 @@ async function getJSON(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)thr
 function elapsed(st){
   const p=st.period||0, raw=String(st.displayClock||'0:00'), c=raw.split(':'), left=c.length>1?(+c[0]||0)+(+c[1]||0)/60:(parseFloat(raw)||0)/60;
   if(!p)return 0;
+  if(/HALFTIME|END_PERIOD/.test(st.type?.name||''))return p<=4?p*12:48+(p-4)*5; // breaks: ESPN's clock can show 12:00
   return p<=4?(p-1)*12+(12-left):48+(p-5)*5+(5-left);
 }
 
