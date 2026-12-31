@@ -33,7 +33,6 @@ window.BETS=[
 ["B712","2027-01-01 13:10","Dabble","NYK @ PHX","Dejounte Murray","Under 1.5 Threes","1.72","50","ladder","threes","Under"],
 ["B713","2027-01-01 07:10","Neds","LAC @ CLE","Sam Merrill","Over 2.5 Rebounds","1.73","50","ladder","rebounds","Over"],
 ["B714","2027-01-01 05:10","Neds","SAS @ CHA","Carter Bryant","2+ Threes","3.15","50","ladder","threes","Over"],
-["B715","2027-01-01 07:10","Neds","LAC @ CLE","Baba Miller","15+ Points","4.25","50","ladder","points","Over"],
 ["B716","2027-01-01 12:10","Dabble","LAL @ NOP","Quentin Grimes","Under 15.5 Pts+Ast","2.05","50","ladder","pts+ast","Under"],
 ["B717","2027-01-01 07:10","Dabble","ORL @ IND","Anthony Black","Over 4.5 Assists","2.05","50","ladder","assists","Over"],
 ["B718","2027-01-01 07:10","Dabble","MIL @ ATL","Zuby Ejiofor","Over 4.5 Rebounds","2.05","50","ladder","rebounds","Over"],
