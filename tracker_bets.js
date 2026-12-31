@@ -24,7 +24,6 @@ window.BETS=[
 ["B672","2026-12-31 14:10","Dabble","HOU @ GSW","Gui Santos","Under 3.5 Assists","1.62","50","ladder","assists","Under"],
 ["B673","2026-12-31 14:10","Dabble","HOU @ GSW","Marcus Smart","Under 1.5 Threes","2.45","50","ladder","threes","Under"],
 ["B674","2026-12-31 12:10","Dabble","BOS @ CHI","Jordan Walsh","Over 5.5 Points","2.08","50","ladder","points","Over"],
-["B675","2026-12-31 14:10","Dabble","HOU @ GSW","Tari Eason","Over 6.5 Rebounds","2.35","50","ladder","rebounds","Over"],
 ["B676","2026-12-31 14:10","Dabble","HOU @ GSW","Reed Sheppard","Over 9.5 Points","2.05","50","ladder","points","Over"],
 ["B677","2026-12-31 14:10","Dabble","HOU @ GSW","Brandin Podziemski","Under 4.5 Rebounds","2.02","50","ladder","rebounds","Under"],
 ["B678","2026-12-31 11:40","Dabble","WAS @ TOR","RJ Barrett","Under 5.5 Assists","1.68","50","stats-trial","assists","Under"],
