@@ -44,5 +44,10 @@ window.BETS=[
 ["B724","2027-01-01 13:10","Neds","NYK @ PHX","Mikal Bridges","30+ Points","29.00","50","fun","points","Over"],
 ["B725","2027-01-01 13:10","Dabble","NYK @ PHX","Jalen Brunson","Over 8.5 Reb+Ast","1.98","50","stats-trial","reb+ast","Over"],
 ["B726","2027-01-01 10:10","PointsBet","BKN @ SAC","Darius Acuff Jr.","34+ Points","8.00","50","fun","points","Over"],
-["B727","2027-01-01 10:10","PointsBet","BKN @ SAC","Darius Acuff Jr.","37+ Points","12.00","12.50","bonus","points","Over"]
+["B727","2027-01-01 10:10","PointsBet","BKN @ SAC","Darius Acuff Jr.","37+ Points","12.00","12.50","bonus","points","Over"],
+["B728","2027-01-01 13:10","Dabble","NYK @ PHX","Karl-Anthony Towns","Over 17.5 Reb+Ast","2.50","50","ladder","reb+ast","Over"],
+["B729","2027-01-01 12:10","Dabble","LAL @ NOP","Luka Doncic","Over 40.5 Pts+Ast","2.05","50","ladder","pts+ast","Over"],
+["B730","2027-01-01 12:10","Dabble","MIA @ OKC","Klay Thompson","Over 2.5 Threes","1.60","50","ladder","threes","Over"],
+["B731","2027-01-01 12:10","Neds","MIA @ OKC","Bennett Stirtz","16+ Points","8.50","50","fun","points","Over"],
+["B732","2027-01-01 12:10","Neds","MIA @ OKC","Klay Thompson","26+ Points","29.00","50","fun","points","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
