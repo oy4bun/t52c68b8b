@@ -2,7 +2,6 @@
 const K=["id","game_aedt","book","game","bet","line","odds","stake","ledger","prop_type","side"];
 window.BETS=[
 ["B784","2027-01-03 09:10","Dabble","NYK @ DEN","Trevon Brazile","6+ Rebounds","1.98","50","ladder","rebounds","Over"],
-["B785","2027-01-03 09:10","Neds","NYK @ DEN","Trevon Brazile","16+ Points","12.50","50","fun","points","Over"],
 ["B786","2027-01-03 11:10","Neds","MIA @ NOP","Giannis Antetokounmpo","Over 4.5 Assists","1.87","50","ladder","assists","Over"],
 ["B787","2027-01-03 05:10","Dabble","CLE @ CHA","Dennis Schroder","5+ Assists","1.70","50","ladder","assists","Over"],
 ["B788","2027-01-03 09:10","Neds","NYK @ DEN","Jalen Brunson","Under 3.5 Rebounds","1.68","50","ladder","rebounds","Under"],
@@ -16,5 +15,6 @@ window.BETS=[
 ["B796","2027-01-03 11:40","Dabble","DAL @ ATL","Dyson Daniels","Under 8.5 Rebounds","2.00","50","ladder","rebounds","Under"],
 ["B797","2027-01-03 11:40","Dabble","DAL @ ATL","Kingston Flemings","Under 3.5 Rebounds","2.02","50","ladder","rebounds","Under"],
 ["B798","2027-01-03 11:40","Neds","DAL @ ATL","Zuby Ejiofor","18+ Points","14.00","50","fun","points","Over"],
-["B799","2027-01-03 11:10","Neds","MIA @ NOP","Jeremiah Fears","30+ Points","29.00","50","fun","points","Over"]
+["B799","2027-01-03 11:10","Neds","MIA @ NOP","Jeremiah Fears","30+ Points","29.00","50","fun","points","Over"],
+["B800","2027-01-03 09:10","Neds","NYK @ DEN","Trevon Brazile","16+ Points","14.00","47.50","fun","points","Over"]
 ].map(r=>Object.fromEntries(K.map((k,i)=>[k,r[i]])));
